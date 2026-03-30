@@ -1,0 +1,10 @@
+{
+    "pythonVersion": "3.14",
+    "pythonPlatform": "Windows",
+    "venvPath": "",
+    "extraPaths": [
+        "C:\\Python314\\Lib\\site-packages"
+    ],
+    "reportMissingImports": "none",
+    "reportMissingModuleSource": "none"
+}

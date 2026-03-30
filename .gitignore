@@ -1,0 +1,34 @@
+# Environment
+.env
+
+# Node (frontend)
+node_modules/
+dist/
+
+# Python (backend)
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# ML models & weights
+*.pt
+*.pth
+*.onnx
+
+# Training/Test datasets (very large)
+train/
+test/
+valid/
+runs/
+metrics/
+
+# Generated / uploads
+uploads/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
